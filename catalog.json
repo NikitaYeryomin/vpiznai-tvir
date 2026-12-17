@@ -1,0 +1,755 @@
+{
+ "playlists": [
+  {
+   "id": "medrysh-1-do-bakha",
+   "title": "Світова музлітература — до Баха (Медриш, вип. 1)",
+   "youtubePlaylistId": "PLdBxVNM2dTfM",
+   "items": [
+    {
+     "id": "couperin-barricades",
+     "composer": "Ф. Куперен",
+     "work": "«Таємничі бар'єри» (Les Barricades mystérieuses)",
+     "sources": [
+      {
+       "videoId": "M33mfhQUJnM",
+       "start": 0,
+       "end": 177,
+       "ytTitle": "Jean Rondeau - Couperin: Les Barricades Mystérieuses - Concertgebouw Sessions"
+      }
+     ]
+    },
+    {
+     "id": "rameau-tambourin",
+     "composer": "Ж.-Ф. Рамо",
+     "work": "«Тамбурин»",
+     "sources": [
+      {
+       "videoId": "f87IKvKC_2Y",
+       "start": 0,
+       "end": 72,
+       "ytTitle": "08. J.P.Rameau - Tambourin - Pièces de Clavecin (Scott Ross)"
+      }
+     ]
+    },
+    {
+     "id": "rameau-poule",
+     "composer": "Ж.-Ф. Рамо",
+     "work": "«Курка»",
+     "sources": [
+      {
+       "videoId": "8yiJOImd6k0",
+       "start": 0,
+       "end": 400,
+       "ytTitle": "Jean-Philippe Rameau, La Poule"
+      }
+     ]
+    },
+    {
+     "id": "rameau-oiseaux",
+     "composer": "Ж.-Ф. Рамо",
+     "work": "«Переклик птахів»",
+     "sources": [
+      {
+       "videoId": "8W8bUhHprQM",
+       "start": 0,
+       "end": 189,
+       "ytTitle": "J. P. Rameau: Le Rappel des Oiseaux - Scott Ross clavecin"
+      }
+     ]
+    },
+    {
+     "id": "vivaldi-season-1",
+     "composer": "А. Вівальді",
+     "work": "«Пори року»",
+     "part": "«Весна» E-dur",
+     "sources": [
+      {
+       "videoId": "ASSbHLQ3KGY",
+       "start": 0,
+       "end": 599,
+       "ytTitle": "Il Giardino Armonico - Vivaldi - Four Seasons - Spring"
+      }
+     ]
+    },
+    {
+     "id": "vivaldi-season-2",
+     "composer": "А. Вівальді",
+     "work": "«Пори року»",
+     "part": "«Літо» g-moll",
+     "sources": [
+      {
+       "videoId": "D5hCGaOWdwE",
+       "start": 0,
+       "end": 599,
+       "ytTitle": "Il Giardino Armonico - Vivaldi - Four Seasons - Summer"
+      }
+     ]
+    },
+    {
+     "id": "vivaldi-season-3",
+     "composer": "А. Вівальді",
+     "work": "«Пори року»",
+     "part": "«Осінь» F-dur",
+     "sources": [
+      {
+       "videoId": "dAi01pNsHmA",
+       "start": 0,
+       "end": 659,
+       "ytTitle": "Il Giardino Armonico - Vivaldi - Four Seasons - Autumn"
+      }
+     ]
+    },
+    {
+     "id": "vivaldi-season-4",
+     "composer": "А. Вівальді",
+     "work": "«Пори року»",
+     "part": "«Зима» f-moll",
+     "sources": [
+      {
+       "videoId": "I-mKf4RRVsI",
+       "start": 0,
+       "end": 522,
+       "ytTitle": "Il Giardino Armonico - Vivaldi - Four Seasons - Winter"
+      }
+     ]
+    },
+    {
+     "id": "handel-passacaglia",
+     "composer": "Г.Ф. Гендель",
+     "work": "Пасакалія g-moll",
+     "sources": [
+      {
+       "videoId": "13oQxH21TWg",
+       "start": 0,
+       "end": 319,
+       "ytTitle": "G.F. HANDEL - \"Passacaglia\" - Keyboard Suite No. 7 HWV 432 | Fernando Cordella (harpsichord)"
+      }
+     ]
+    },
+    {
+     "id": "handel-concerto-grosso-6",
+     "composer": "Г.Ф. Гендель",
+     "work": "Concerto grosso g-moll op. 6 № 6",
+     "sources": [
+      {
+       "videoId": "dvLXGJldWLU",
+       "start": 0,
+       "end": 950,
+       "ytTitle": "G.F. HANDEL - Concerto Grosso Op. 6, nº 6 in G minor HWV 324 -ASMIF-Marriner"
+      }
+     ]
+    },
+    {
+     "id": "samson-overture",
+     "composer": "Г.Ф. Гендель",
+     "work": "Ораторія «Самсон»",
+     "part": "Увертюра",
+     "sources": [
+      {
+       "videoId": "tua5wVlYmmo",
+       "start": 0,
+       "end": 250,
+       "ytTitle": "Handel- Samson HWV 57 - Handel for All"
+      }
+     ]
+    },
+    {
+     "id": "samson-awake-trumpet",
+     "composer": "Г.Ф. Гендель",
+     "work": "Ораторія «Самсон»",
+     "part": "Хор «Звучи, трубо»",
+     "sources": [
+      {
+       "videoId": "tua5wVlYmmo",
+       "start": 285,
+       "end": 389,
+       "ytTitle": "Handel- Samson HWV 57 - Handel for All"
+      }
+     ]
+    },
+    {
+     "id": "samson-total-eclipse",
+     "composer": "Г.Ф. Гендель",
+     "work": "Ораторія «Самсон»",
+     "part": "Арія Самсона «Вічна темрява»",
+     "sources": [
+      {
+       "videoId": "tua5wVlYmmo",
+       "start": 1352,
+       "end": 1556,
+       "ytTitle": "Handel- Samson HWV 57 - Handel for All"
+      },
+      {
+       "videoId": "dCd0-42mqbA",
+       "start": 0,
+       "end": 218,
+       "ytTitle": "Samson, HWV 57, Act 1: Aria. \"Total Eclipse!\" (Samson)"
+      }
+     ]
+    },
+    {
+     "id": "samson-first-beam",
+     "composer": "Г.Ф. Гендель",
+     "work": "Ораторія «Самсон»",
+     "part": "Хор «О, первісний промінь»",
+     "sources": [
+      {
+       "videoId": "tua5wVlYmmo",
+       "start": 1632,
+       "end": 1819,
+       "ytTitle": "Handel- Samson HWV 57 - Handel for All"
+      }
+     ]
+    },
+    {
+     "id": "samson-manoah",
+     "composer": "Г.Ф. Гендель",
+     "work": "Ораторія «Самсон»",
+     "part": "Арія Маноа «Thy glorious deeds»",
+     "sources": [
+      {
+       "videoId": "tua5wVlYmmo",
+       "start": 2231,
+       "end": 2508,
+       "ytTitle": "Handel- Samson HWV 57 - Handel for All"
+      }
+     ]
+    },
+    {
+     "id": "samson-dalila-faith",
+     "composer": "Г.Ф. Гендель",
+     "work": "Ораторія «Самсон»",
+     "part": "Арія Даліли «Мої віра і правда»",
+     "sources": [
+      {
+       "videoId": "tua5wVlYmmo",
+       "start": 5301,
+       "end": 5624,
+       "ytTitle": "Handel- Samson HWV 57 - Handel for All"
+      }
+     ]
+    },
+    {
+     "id": "samson-harapha",
+     "composer": "Г.Ф. Гендель",
+     "work": "Ораторія «Самсон»",
+     "part": "Арія Харафи «Honour and arms»",
+     "sources": [
+      {
+       "videoId": "tua5wVlYmmo",
+       "start": 6263,
+       "end": 6580,
+       "ytTitle": "Handel- Samson HWV 57 - Handel for All"
+      }
+     ]
+    },
+    {
+     "id": "samson-thus-sun",
+     "composer": "Г.Ф. Гендель",
+     "work": "Ораторія «Самсон»",
+     "part": "Арія Самсона «Сонце піднімається над синім морем»",
+     "sources": [
+      {
+       "videoId": "tua5wVlYmmo",
+       "start": 8087,
+       "end": 8362,
+       "ytTitle": "Handel- Samson HWV 57 - Handel for All"
+      }
+     ]
+    },
+    {
+     "id": "samson-dagon",
+     "composer": "Г.Ф. Гендель",
+     "work": "Ораторія «Самсон»",
+     "part": "Арія «Ворогів звалив наш бог Дагон»",
+     "sources": [
+      {
+       "videoId": "tua5wVlYmmo",
+       "start": 8554,
+       "end": 8755,
+       "ytTitle": "Handel- Samson HWV 57 - Handel for All"
+      }
+     ]
+    },
+    {
+     "id": "samson-temple",
+     "composer": "Г.Ф. Гендель",
+     "work": "Ораторія «Самсон»",
+     "part": "Сцена руйнування храму",
+     "sources": [
+      {
+       "videoId": "tua5wVlYmmo",
+       "start": 9051,
+       "end": 9140,
+       "ytTitle": "Handel- Samson HWV 57 - Handel for All"
+      }
+     ]
+    },
+    {
+     "id": "samson-micah-lament",
+     "composer": "Г.Ф. Гендель",
+     "work": "Ораторія «Самсон»",
+     "part": "Арія Міхи з хором «Оплакуємо твого сина, Ізраїлю»",
+     "sources": [
+      {
+       "videoId": "tua5wVlYmmo",
+       "start": 9389,
+       "end": 9618,
+       "ytTitle": "Handel- Samson HWV 57 - Handel for All"
+      }
+     ]
+    },
+    {
+     "id": "bach-toccata-fugue-d",
+     "composer": "Й.С. Бах",
+     "work": "Токата і фуга d-moll",
+     "sources": [
+      {
+       "videoId": "Pi0IuyTS_ic",
+       "start": 0,
+       "end": 556,
+       "ytTitle": "Bach - Toccata and Fugue in D minor BWV 565 - Van Doeselaar | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-chorale-ich-ruf",
+     "composer": "Й.С. Бах",
+     "work": "Хоральна прелюдія f-moll «Ich ruf zu dir, Herr»",
+     "sources": [
+      {
+       "videoId": "fLLEumabTPA",
+       "start": 0,
+       "end": 176,
+       "ytTitle": "Bach - Ich ruf zu dir, Herr Jesu Christ BWV 639 - Van Doeselaar | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-chorale-wachet-auf",
+     "composer": "Й.С. Бах",
+     "work": "Хоральна прелюдія Es-dur «Wachet auf»",
+     "sources": [
+      {
+       "videoId": "IiUyz4HG-Kc",
+       "start": 0,
+       "end": 260,
+       "ytTitle": "Bach - Wachet auf, ruft uns die Stimme BWV 645 - Zerer | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-chorale-nun-komm",
+     "composer": "Й.С. Бах",
+     "work": "Хоральна прелюдія g-moll «Nun komm, der Heiden Heiland»",
+     "sources": [
+      {
+       "videoId": "K2ANMpDoRow",
+       "start": 0,
+       "end": 282,
+       "ytTitle": "Bach - Nun komm, der Heiden Heiland BWV 659 - Van Doeselaar | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-chromatic-fantasia",
+     "composer": "Й.С. Бах",
+     "work": "«Хроматична фантазія і фуга» d-moll",
+     "part": "Фантазія",
+     "sources": [
+      {
+       "videoId": "38hgCCoGxgE",
+       "start": 0,
+       "end": 373,
+       "ytTitle": "Bach - Chromatic Fantasia and fugue in D minor BWV 903 - Van Delft | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-chromatic-fugue",
+     "composer": "Й.С. Бах",
+     "work": "«Хроматична фантазія і фуга» d-moll",
+     "part": "Фуга",
+     "sources": [
+      {
+       "videoId": "38hgCCoGxgE",
+       "start": 373,
+       "end": 691,
+       "ytTitle": "Bach - Chromatic Fantasia and fugue in D minor BWV 903 - Van Delft | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-italian-1",
+     "composer": "Й.С. Бах",
+     "work": "«Італійський концерт» F-dur",
+     "part": "I ч. (Allegro)",
+     "sources": [
+      {
+       "videoId": "wjXCJL8P0rs",
+       "start": 0,
+       "end": 262,
+       "ytTitle": "Bach - Italian Concerto in F major BWV 971 - Schornsheim | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-italian-2",
+     "composer": "Й.С. Бах",
+     "work": "«Італійський концерт» F-dur",
+     "part": "II ч. Andante",
+     "sources": [
+      {
+       "videoId": "wjXCJL8P0rs",
+       "start": 262,
+       "end": 544,
+       "ytTitle": "Bach - Italian Concerto in F major BWV 971 - Schornsheim | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-italian-3",
+     "composer": "Й.С. Бах",
+     "work": "«Італійський концерт» F-dur",
+     "part": "III ч. Presto",
+     "sources": [
+      {
+       "videoId": "wjXCJL8P0rs",
+       "start": 544,
+       "end": 789,
+       "ytTitle": "Bach - Italian Concerto in F major BWV 971 - Schornsheim | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-wtc-846",
+     "composer": "Й.С. Бах",
+     "work": "ДТК, I том",
+     "part": "Прелюдія і фуга C-dur",
+     "sources": [
+      {
+       "videoId": "c8rxkDAaaJ0",
+       "start": 0,
+       "end": 272,
+       "ytTitle": "Prelude and Fugue: No. 1 in C Major, BWV 846"
+      }
+     ]
+    },
+    {
+     "id": "bach-wtc-847",
+     "composer": "Й.С. Бах",
+     "work": "ДТК, I том",
+     "part": "Прелюдія і фуга c-moll",
+     "sources": [
+      {
+       "videoId": "I1MFOgx1NYY",
+       "start": 0,
+       "end": 180,
+       "ytTitle": "Prelude and Fugue: No. 2 in C Minor, BWV 847"
+      }
+     ]
+    },
+    {
+     "id": "bach-wtc-849",
+     "composer": "Й.С. Бах",
+     "work": "ДТК, I том",
+     "part": "Прелюдія і фуга cis-moll",
+     "sources": [
+      {
+       "videoId": "x1x57omCE8s",
+       "start": 0,
+       "end": 576,
+       "ytTitle": "Prelude and Fugue: No. 4 in C-Sharp Minor, BWV 849"
+      }
+     ]
+    },
+    {
+     "id": "bach-wtc-850",
+     "composer": "Й.С. Бах",
+     "work": "ДТК, I том",
+     "part": "Прелюдія і фуга D-dur",
+     "sources": [
+      {
+       "videoId": "g3W9BB0FC0c",
+       "start": 0,
+       "end": 183,
+       "ytTitle": "Prelude and Fugue: No. 5 in D Major, BWV 850"
+      }
+     ]
+    },
+    {
+     "id": "bach-wtc-853",
+     "composer": "Й.С. Бах",
+     "work": "ДТК, I том",
+     "part": "Прелюдія і фуга es-moll",
+     "sources": [
+      {
+       "videoId": "gXnRl6VHzjI",
+       "start": 0,
+       "end": 653,
+       "ytTitle": "Prelude and Fugue: No. 8 in E-Flat Minor, BWV 853"
+      }
+     ]
+    },
+    {
+     "id": "bach-wtc-861",
+     "composer": "Й.С. Бах",
+     "work": "ДТК, I том",
+     "part": "Прелюдія і фуга g-moll",
+     "sources": [
+      {
+       "videoId": "4ZN6CVBBLq4",
+       "start": 0,
+       "end": 293,
+       "ytTitle": "Prelude and Fugue: No. 16 in G Minor, BWV 861"
+      }
+     ]
+    },
+    {
+     "id": "bach-mass-kyrie",
+     "composer": "Й.С. Бах",
+     "work": "Меса h-moll",
+     "part": "№ 1 «Kyrie eleison»",
+     "sources": [
+      {
+       "videoId": "3FLbiDrn8IE",
+       "start": 0,
+       "end": 667,
+       "ytTitle": "Bach - Mass in B minor BWV 232 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-mass-gloria",
+     "composer": "Й.С. Бах",
+     "work": "Меса h-moll",
+     "part": "№ 4 «Gloria»",
+     "sources": [
+      {
+       "videoId": "3FLbiDrn8IE",
+       "start": 1183,
+       "end": 1285,
+       "ytTitle": "Bach - Mass in B minor BWV 232 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-mass-incarnatus",
+     "composer": "Й.С. Бах",
+     "work": "Меса h-moll",
+     "part": "№ 15 «Et incarnatus»",
+     "sources": [
+      {
+       "videoId": "3FLbiDrn8IE",
+       "start": 3758,
+       "end": 3952,
+       "ytTitle": "Bach - Mass in B minor BWV 232 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-mass-crucifixus",
+     "composer": "Й.С. Бах",
+     "work": "Меса h-moll",
+     "part": "№ 16 «Crucifixus»",
+     "sources": [
+      {
+       "videoId": "3FLbiDrn8IE",
+       "start": 3952,
+       "end": 4138,
+       "ytTitle": "Bach - Mass in B minor BWV 232 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-mass-resurrexit",
+     "composer": "Й.С. Бах",
+     "work": "Меса h-moll",
+     "part": "№ 17 «Et resurrexit»",
+     "sources": [
+      {
+       "videoId": "3FLbiDrn8IE",
+       "start": 4138,
+       "end": 4377,
+       "ytTitle": "Bach - Mass in B minor BWV 232 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-mass-sanctus",
+     "composer": "Й.С. Бах",
+     "work": "Меса h-moll",
+     "part": "№ 20 «Sanctus»",
+     "sources": [
+      {
+       "videoId": "3FLbiDrn8IE",
+       "start": 5071,
+       "end": 5219,
+       "ytTitle": "Bach - Mass in B minor BWV 232 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-mass-agnus",
+     "composer": "Й.С. Бах",
+     "work": "Меса h-moll",
+     "part": "№ 23 «Agnus Dei»",
+     "sources": [
+      {
+       "videoId": "3FLbiDrn8IE",
+       "start": 5946,
+       "end": 6319,
+       "ytTitle": "Bach - Mass in B minor BWV 232 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-mass-dona",
+     "composer": "Й.С. Бах",
+     "work": "Меса h-moll",
+     "part": "№ 24 «Dona nobis pacem»",
+     "sources": [
+      {
+       "videoId": "3FLbiDrn8IE",
+       "start": 6319,
+       "end": 6522,
+       "ytTitle": "Bach - Mass in B minor BWV 232 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-passion-1",
+     "composer": "Й.С. Бах",
+     "work": "«Страсті за Матфієм»",
+     "part": "№ 1 Хор «Kommt, ihr Töchter»",
+     "sources": [
+      {
+       "videoId": "ZwVW1ttVhuQ",
+       "start": 0,
+       "end": 526,
+       "ytTitle": "Bach - St Matthew Passion BWV 244 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-passion-12",
+     "composer": "Й.С. Бах",
+     "work": "«Страсті за Матфієм»",
+     "part": "№ 12 Арія «Blute nur, du liebes Herz»",
+     "sources": [
+      {
+       "videoId": "ZwVW1ttVhuQ",
+       "start": 1088,
+       "end": 1383,
+       "ytTitle": "Bach - St Matthew Passion BWV 244 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-passion-35",
+     "composer": "Й.С. Бах",
+     "work": "«Страсті за Матфієм»",
+     "part": "№ 35 Хор «O Mensch, bewein dein Sünde groß»",
+     "sources": [
+      {
+       "videoId": "ZwVW1ttVhuQ",
+       "start": 3818,
+       "end": 4156,
+       "ytTitle": "Bach - St Matthew Passion BWV 244 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-passion-47",
+     "composer": "Й.С. Бах",
+     "work": "«Страсті за Матфієм»",
+     "part": "№ 47 Арія «Erbarme dich»",
+     "sources": [
+      {
+       "videoId": "ZwVW1ttVhuQ",
+       "start": 5179,
+       "end": 5554,
+       "ytTitle": "Bach - St Matthew Passion BWV 244 - Van Veldhoven | Netherlands Bach Society"
+      },
+      {
+       "videoId": "Zry9dpM1_n4",
+       "start": 0,
+       "end": 383,
+       "ytTitle": "Bach - Erbarme dich, mein Gott from St Matthew Passion BWV 244 | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-passion-70",
+     "composer": "Й.С. Бах",
+     "work": "«Страсті за Матфієм»",
+     "part": "№ 70 Арія альта з хором «Sehet, Jesus hat die Hand»",
+     "sources": [
+      {
+       "videoId": "ZwVW1ttVhuQ",
+       "start": 8187,
+       "end": 8490,
+       "ytTitle": "Bach - St Matthew Passion BWV 244 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-passion-78",
+     "composer": "Й.С. Бах",
+     "work": "«Страсті за Матфієм»",
+     "part": "№ 78 Заключний хор «Wir setzen uns mit Tränen nieder»",
+     "sources": [
+      {
+       "videoId": "ZwVW1ttVhuQ",
+       "start": 9525,
+       "end": 9871,
+       "ytTitle": "Bach - St Matthew Passion BWV 244 - Van Veldhoven | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-brandenburg4-1",
+     "composer": "Й.С. Бах",
+     "work": "«Бранденбурзький» концерт № 4 G-dur",
+     "part": "I ч. Allegro",
+     "sources": [
+      {
+       "videoId": "oSZJ__GIbms",
+       "start": 0,
+       "end": 402,
+       "ytTitle": "Bach - 'Brandenburg' Concerto no. 4 in G major BWV 1049 - Sato | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-brandenburg4-2",
+     "composer": "Й.С. Бах",
+     "work": "«Бранденбурзький» концерт № 4 G-dur",
+     "part": "II ч. Andante",
+     "sources": [
+      {
+       "videoId": "oSZJ__GIbms",
+       "start": 402,
+       "end": 621,
+       "ytTitle": "Bach - 'Brandenburg' Concerto no. 4 in G major BWV 1049 - Sato | Netherlands Bach Society"
+      }
+     ]
+    },
+    {
+     "id": "bach-brandenburg4-3",
+     "composer": "Й.С. Бах",
+     "work": "«Бранденбурзький» концерт № 4 G-dur",
+     "part": "III ч. Presto",
+     "sources": [
+      {
+       "videoId": "oSZJ__GIbms",
+       "start": 621,
+       "end": 885,
+       "ytTitle": "Bach - 'Brandenburg' Concerto no. 4 in G major BWV 1049 - Sato | Netherlands Bach Society"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

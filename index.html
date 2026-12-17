@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Впізнай твір — музична вікторина</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Впізнай твір</h1>
+    <p class="sub">Тренування з музичної літератури: слухайте фрагмент і обирайте, що прозвучало.</p>
+  </header>
+
+  <!-- Налаштування -->
+  <section id="screen-setup" class="screen">
+    <div class="field">
+      <label for="playlist">Плейлист</label>
+      <select id="playlist"></select>
+    </div>
+
+    <div class="field">
+      <div class="row-between">
+        <span class="label">Композитори</span>
+        <span class="links"><button type="button" class="link" id="comp-all">усі</button> · <button type="button" class="link" id="comp-none">жодного</button></span>
+      </div>
+      <div id="composers" class="chips"></div>
+      <p class="hint" id="pool-info"></p>
+    </div>
+
+    <div class="field">
+      <label for="seconds">Тривалість фрагмента: <b id="seconds-val">15</b> с</label>
+      <input type="range" id="seconds" min="5" max="60" step="5" value="15">
+    </div>
+    <div class="grid">
+      <div class="field">
+        <label for="count">Кількість питань</label>
+        <select id="count">
+          <option value="5">5</option>
+          <option value="10" selected>10</option>
+          <option value="20">20</option>
+          <option value="30">30</option>
+          <option value="all">усі твори</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="options">Варіантів відповіді</label>
+        <select id="options">
+          <option>3</option><option selected>4</option><option>5</option><option>6</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="difficulty">Складність</label>
+        <select id="difficulty">
+          <option value="normal" selected>Звичайна</option>
+          <option value="hard">Складна (той самий композитор)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="mode">Режим</label>
+        <select id="mode">
+          <option value="train" selected>Тренування</option>
+          <option value="exam">Іспит (без підказок)</option>
+        </select>
+      </div>
+    </div>
+    <p class="hint" id="mode-hint"></p>
+
+    <button id="start" class="primary big">Почати</button>
+
+    <div id="hardest" class="hardest" hidden>
+      <h2>Найважчі для вас</h2>
+      <ol id="hardest-list"></ol>
+      <button type="button" class="link" id="reset-stats">очистити статистику</button>
+    </div>
+  </section>
+
+  <!-- Питання -->
+  <section id="screen-question" class="screen" hidden>
+    <div class="row-between progress-row">
+      <span id="progress"></span>
+      <span id="score"></span>
+    </div>
+    <div class="bar"><div id="bar-fill"></div></div>
+
+    <div class="listen">
+      <div id="status" class="status">Завантаження…</div>
+      <div class="meter"><div id="meter-fill"></div></div>
+      <div class="listen-actions" id="listen-actions">
+        <button id="replay" type="button">↺ Прослухати ще раз</button>
+        <button id="another" type="button">⤨ Інший фрагмент</button>
+      </div>
+    </div>
+
+    <h2 class="q">Який твір прозвучав?</h2>
+    <div id="answers" class="answers"></div>
+
+    <div id="feedback" class="feedback" hidden></div>
+    <div class="row-end">
+      <button id="quit" type="button" class="link">завершити</button>
+      <button id="next" class="primary" hidden>Далі →</button>
+    </div>
+  </section>
+
+  <!-- Результати -->
+  <section id="screen-results" class="screen" hidden>
+    <h2 id="result-title"></h2>
+    <p id="result-sub" class="sub"></p>
+    <div class="row-wrap">
+      <button id="again" class="primary">Ще раз</button>
+      <button id="retry-wrong">Повторити помилки</button>
+      <button id="to-setup">Змінити налаштування</button>
+    </div>
+    <table class="review">
+      <thead><tr><th>#</th><th>Твір</th><th>Ваша відповідь</th><th>Фрагмент</th></tr></thead>
+      <tbody id="review"></tbody>
+    </table>
+  </section>
+</main>
+
+<div id="player-wrap" aria-hidden="true"><div id="player"></div></div>
+<script src="app.js"></script>
+<script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>
